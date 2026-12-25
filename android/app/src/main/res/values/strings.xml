@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Helpria</string>
+    <string name="title_activity_main">Helpria</string>
+    <string name="package_name">com.helpria.community</string>
+    <string name="custom_url_scheme">com.helpria.community</string>
+</resources>
