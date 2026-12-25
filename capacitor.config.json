@@ -1,0 +1,11 @@
+{
+  "appId": "com.helpria.community",
+  "appName": "Helpria",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
