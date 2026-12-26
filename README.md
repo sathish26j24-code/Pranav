@@ -1,8 +1,8 @@
-# Helpria – Local Community Help Request Platform
+# Bazario – Local Community Help Request Platform
 
 > **A platform that connects people who need help with people who are ready to help.**
 
-Helpria is a responsive web and Android mobile application (built with **React**, **Vite**, **Capacitor**, **Java**, and **Gradle**) that centralizes local community help requests, volunteer coordination, real-time status tracking, notifications, and moderation.
+Bazario is a responsive web and Android mobile application (built with **React**, **Vite**, **Capacitor**, **Java**, and **Gradle**) that centralizes local community help requests, volunteer coordination, real-time status tracking, notifications, and moderation.
 
 ---
 
@@ -12,7 +12,7 @@ Helpria is a responsive web and Android mobile application (built with **React**
 
 ```mermaid
 flowchart TD
-    A["User Opens Helpria (Web or Android APK)"] --> B{"Authenticated?"}
+    A["User Opens Bazario (Web or Android APK)"] --> B{"Authenticated?"}
     B -- No --> C["AuthView: Sign In / Register / Quick Demo"]
     C --> D["Community Dashboard"]
     B -- Yes --> D
